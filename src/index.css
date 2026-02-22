@@ -1,0 +1,17 @@
+@import "tailwindcss";
+@config "../tailwind.config.js";
+
+/* 
+   Shared Global Styles
+   This file should strictly contain Tailwind directives and highly generic utilities
+   that apply to BOTH Admin and Public sites.
+*/
+
+.container-custom {
+  max-width: 80rem;
+  /* 7xl approx */
+  margin-left: auto;
+  margin-right: auto;
+  padding-left: 1rem;
+  padding-right: 1rem;
+}

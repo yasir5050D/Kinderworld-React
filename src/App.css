@@ -1,0 +1,36 @@
+.image-fixed-size-figure {
+    height: 14.5rem;
+}
+
+.image-fixed-size-figure img {
+    height: 100%;
+    width: 100%;
+    object-fit: cover;
+}
+
+.fixed-content-card {
+    height: 3rem;
+    width: 100%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    margin-top: 1.5rem;
+    margin-bottom: 1.5rem;
+}
+
+.fixed-content-card p {
+    margin: 0;
+}
+
+/* Slick Slider Course Cards */
+.Courses_Slider .slick-slide {
+    padding: 0 15px;
+}
+
+.Courses_Slider .slick-slide>div {
+    width: 100%;
+}
+
+.Courses_Slider .slick-list {
+    margin: 0 -15px;
+}

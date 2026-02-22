@@ -1,0 +1,18 @@
+/* Styles specific to the public website */
+/* These should NOT be loaded in the admin dashboard */
+
+/* Conflict Resolution: Tailwind vs Bootstrap */
+.collapse {
+    visibility: visible !important;
+}
+
+.navbar-collapse:not(.show) {
+    display: none;
+}
+
+@media (min-width: 992px) {
+    .navbar-expand-lg .navbar-collapse {
+        display: flex !important;
+        visibility: visible !important;
+    }
+}
